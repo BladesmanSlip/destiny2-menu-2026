@@ -1,0 +1,8 @@
+# w9g7-797808
+*.log
+__pycache__/
+*.egg-info/
+*.class
+Thumbs.db
+target/
+# page-w9g7-797808
