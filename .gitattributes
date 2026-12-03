@@ -1,0 +1,6 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.java linguist-language=Java linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# page-w9g7-797808
