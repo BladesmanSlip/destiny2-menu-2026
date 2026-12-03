@@ -1,0 +1,15 @@
+{
+  "build": "w9g7-797808",
+  "stack": [
+    "bash",
+    "java",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 888,
+  "mark": "page-w9g7-797808"
+}
